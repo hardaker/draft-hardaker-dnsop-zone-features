@@ -35,6 +35,18 @@ informative:
 
 --- abstract
 
+DNS authoritative servers need to understand certain records within
+the zone file they intend to use serve.  This includes both primary
+servers and secondary servers and is independent of how they are
+receiving and loading the zone data.  To ensure that an authoritative
+server has the sufficient features implemented to serve the full
+contents of the zone to be ingested, this document defines a new
+RRTYPE containing key or key=value pairs indicating features within
+the zone data that are required for an authoritative server to
+support.  This specification serves as the mechanism for other
+specifications to require that features be implemented and provides
+guidance for what those specifications should state happens when a
+feature implementation is not available.
 
 --- middle
 
